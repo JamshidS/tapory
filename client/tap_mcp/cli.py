@@ -187,10 +187,10 @@ def cmd_daemon(args) -> int:
     return 0
 
 def installed_version() -> str:
-    """The installed tap-mcp version, or "unknown" when the package metadata is missing,
+    """The installed tapory version, or "unknown" when the package metadata is missing,
     for example when the client runs from a source checkout without pip install."""
     try:
-        return importlib.metadata.version("tap-mcp")
+        return importlib.metadata.version("tapory")
     except importlib.metadata.PackageNotFoundError:
         return "unknown"
 

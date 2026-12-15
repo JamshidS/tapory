@@ -4,7 +4,9 @@ All notable changes are documented here. The format follows [Keep a Changelog](h
 
 ## [Unreleased]
 
-Initial public release.
+## [0.1.0] - 2026-12-16
+
+Initial public release. The client is on PyPI as `tapory`.
 
 ### Added
 - Knowledge base: publish, search and share session summaries (`private`, `team` or `shared` with users and groups), with a secret scanner.

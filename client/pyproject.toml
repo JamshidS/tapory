@@ -1,11 +1,17 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
 [project]
-name = "tap-mcp"
+name = "tapory"
 version = "0.1.0"
-description = "Tapory MCP server and CLI for coding agents"
-license = { text = "Apache-2.0" }
+description = "Team memory for coding agents: the Tapory CLI, MCP server and daemon"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+keywords = ["claude-code", "mcp", "coding-agents", "knowledge-base", "developer-tools"]
 classifiers = [
   "Development Status :: 3 - Alpha",
-  "License :: OSI Approved :: Apache Software License",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
@@ -16,6 +22,7 @@ dependencies = ["mcp>=2,<3", "httpx"]
 [project.urls]
 Homepage = "https://github.com/JamshidS/tapory"
 Issues = "https://github.com/JamshidS/tapory/issues"
+Changelog = "https://github.com/JamshidS/tapory/blob/master/CHANGELOG.md"
 
 [project.scripts]
 tap = "tap_mcp.cli:main"
