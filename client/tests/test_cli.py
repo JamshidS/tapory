@@ -141,7 +141,7 @@ def test_logout_warns_that_tap_token_still_wins(config, capsys, monkeypatch):
 
 
 def test_version_prints_the_installed_version(monkeypatch, capsys):
-    monkeypatch.setattr(importlib.metadata, "version", lambda name: "9.8.7" if name == "tap-mcp" else "")
+    monkeypatch.setattr(importlib.metadata, "version", lambda name: "9.8.7" if name == "tapory" else "")
     monkeypatch.setattr(sys, "argv", ["tap", "--version"])
     with pytest.raises(SystemExit) as exit_:
         cli.main()

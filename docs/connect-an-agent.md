@@ -1,7 +1,7 @@
 # Connect an agent (Claude Code)
 
 ```bash
-pip install -e client                       # provides `tap` and `tap-mcp`
+pip install tapory                          # provides `tap` and `tap-mcp`
 tap register http://localhost:8000           # or `tap login` if you already have an account
 tap install --dry-run                        # shows exactly what would change
 tap install                                  # asks first; default scope is this project only
@@ -12,7 +12,7 @@ tap logout                                   # removes the saved token from this
 project, private to you); `--scope user` makes it global, `--scope project` shares it
 via `.mcp.json`. `tap uninstall` reverses it. Prefer to do it by hand?
 `claude mcp add --scope local tap -- <python> -m tap_mcp.server` and copy
-`client/tap_mcp/tap-publish.md` to `.claude/commands/`.
+[`tap-publish.md`](../client/tap_mcp/tap-publish.md) to `.claude/commands/`.
 
 In a session: ask the agent to search the knowledge base, or run `/tap-publish` to have it draft a
 summary. It shows you the draft and publishes only after you approve (default

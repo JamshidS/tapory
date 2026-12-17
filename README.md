@@ -69,10 +69,10 @@ Open [http://localhost:8000](http://localhost:8000) for the web panel or [http:/
 
 ### 2. Connect Claude Code
 
-In another terminal, from the repository root:
+In another terminal:
 
 ```bash
-pip install ./client
+pip install tapory
 tap register http://localhost:8000
 tap install
 ```
