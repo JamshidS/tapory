@@ -10,7 +10,7 @@ RUN npm ci --no-audit --no-fund
 COPY web .
 RUN npm run build
 
-FROM python:3.12-alpine
+FROM python:3.15-alpine
 # Pick up Alpine security fixes published after the base image was built.
 RUN apk upgrade --no-cache \
     && adduser -S -H -u 10001 tap
